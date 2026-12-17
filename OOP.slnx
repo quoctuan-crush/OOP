@@ -1,0 +1,9 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Folder Name="/Chapter 2/">
+    <Project Path="Chapter 2/CRectangle/CRectangle.vcxproj" />
+  </Folder>
+</Solution>
